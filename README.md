@@ -1,4 +1,6 @@
 # JobBlynt MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gerrywalter-ai-engineering-jobblynt-mcp-715cbf0e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gerrywalter-ai-engineering-jobblynt-mcp-715cbf0e)
+
 
 Connect an AI assistant to your [JobBlynt](https://jobblynt.com/) account. It can search jobs, check how application software reads your resume, compare the resume with a job advert and prepare application documents from facts you have confirmed.
 
